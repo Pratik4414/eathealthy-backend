@@ -1,13 +1,20 @@
 {
   "name": "eathealthy-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Nutrition lookup REST API for EatHealthy with OpenFoodFacts lookup and local Indian food fallback",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "express",
+    "nutrition",
+    "rest-api",
+    "openfoodfacts"
+  ],
+  "author": "Pratik Maurya",
   "license": "ISC",
   "type": "module",
   "dependencies": {
